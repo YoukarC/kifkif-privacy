@@ -92,12 +92,19 @@ Google's official page
 - **ad and app interactions** (app launch, taps, video views);
 - **diagnostic information** (crash logs, app launch time, hang rate, energy
   usage);
-- **device and account identifiers** (Android advertising ID, app set ID).
+- **device identifiers** (app set ID; never the Android advertising ID, see
+  below).
+
+**Ads suitable for all ages.** Kif-Kif is intended for people aged 13 and
+over and never asks anyone's age. Every ad request is therefore tagged for
+child treatment: no interest-based ads, no remarketing, no transmission of the
+Android advertising ID, and only ads whose content suits everyone (rated G).
+The app also removes the permissions that Google's library declares for the
+advertising ID and the Privacy Sandbox APIs (topics, attribution).
 
 This data is used for advertising, analytics and fraud prevention, and is
-encrypted in transit (TLS). Kif-Kif's publisher receives none of it. You can
-reset or delete the advertising ID in Android settings; Google's privacy policy
-applies: https://policies.google.com/privacy. The one-time Kif-Kif+ purchase
+encrypted in transit (TLS). Kif-Kif's publisher receives none of it. Google's
+privacy policy applies: https://policies.google.com/privacy. The one-time Kif-Kif+ purchase
 (no subscription) removes ads for life: the app then never starts the ad SDK
 and never requests an ad.
 
@@ -128,7 +135,8 @@ screen (and after 5 minutes in the background).
 
 No ads during the first 7 days, and never with the one-time Kif-Kif+ purchase.
 After 7 days on the free version: at most 2 ads per day via Google AdMob,
-with the consent form where required (see above).
+non-personalised and suitable for all ages, with the consent form where
+required (see above).
 
 ## Permissions, and why
 
@@ -137,8 +145,9 @@ with the consent form where required (see above).
   purchase) and, after 7 days without Kif-Kif+, by Google AdMob (consent and ad
   delivery) and, for live sharing, by the temporary local server. Your rituals
   and names are never sent to the publisher or to Google.
-- **Advertising ID (`AD_ID`)** — declared by Google AdMob for ads after 7 days
-  on the free version, subject to your consent.
+- **Advertising ID** — **not requested**: the app removes the `AD_ID`
+  permission that Google AdMob declares, and those of the Privacy Sandbox
+  APIs.
 - **Notifications** — showing the running timer. Optional: the app works
   without it.
 - **Wake and device startup** — permissions of the Android scheduler that the
@@ -169,8 +178,11 @@ they wish. This button does not exist in the published version.
 
 ## Children
 
-Kif-Kif is intended for people aged 18 and over (couples' use) and is not aimed
-at children.
+Kif-Kif is intended for people aged 13 and over. It is not designed for
+children under 13 and is not part of Google Play's Families programme. Since
+some users may count as children under the law of their country, the app
+creates no account, never asks anyone's age, and treats every ad request as
+if it came from a child (see "Deferred advertising").
 
 ## Your rights
 
@@ -187,8 +199,7 @@ stay in control.
   to erase everything from the device. If you turned on Android backup, you manage that copy in
   your phone's and Google account's settings.
 - **Advertising data**: the publisher holds none; for what Google processes, use
-  Google's controls (Android settings: reset or delete the advertising ID;
-  Settings → Ad choices in the app).
+  Google's controls (Settings → Ad choices in the app).
 
 Questions? YoukarC@hotmail.com
 
