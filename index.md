@@ -104,13 +104,21 @@ Google, selon la page officielle de Google
   l'application, appuis, vidéos vues) ;
 - des **informations de diagnostic** (rapports de plantage, temps de lancement,
   blocages, consommation d'énergie) ;
-- des **identifiants d'appareil et de compte** (identifiant publicitaire
-  Android, identifiant d'ensemble d'applications).
+- des **identifiants d'appareil** (identifiant d'ensemble d'applications ;
+  jamais l'identifiant publicitaire Android, voir ci-dessous).
+
+**Publicité adaptée à tous les âges.** Kif-Kif s'adresse aux personnes de
+13 ans et plus et ne demande l'âge de personne. Toutes les demandes
+d'annonces sont donc marquées pour un traitement « enfant » : aucune publicité
+ciblée selon vos centres d'intérêt, aucun remarketing, aucune transmission de
+l'identifiant publicitaire Android, et seulement des annonces dont le contenu
+convient à tous (classement G). L'application retire aussi les autorisations
+que déclare la bibliothèque de Google pour l'identifiant publicitaire et les
+API Privacy Sandbox (centres d'intérêt, attribution).
 
 Ces données servent à la publicité, à l'analyse et à la prévention de la fraude,
 et sont chiffrées pendant leur transmission (TLS). L'éditeur de Kif-Kif ne reçoit
-aucune de ces données. Vous pouvez réinitialiser ou supprimer l'identifiant
-publicitaire dans les paramètres d'Android ; la politique de Google s'applique :
+aucune de ces données. La politique de Google s'applique :
 https://policies.google.com/privacy. L'achat unique Kif-Kif+ (sans
 abonnement) supprime la publicité à vie : l'application ne lance alors jamais le SDK
 publicitaire et ne demande jamais d'annonce.
@@ -143,8 +151,9 @@ quittez l'écran (et après 5 minutes en arrière-plan).
 
 Aucune publicité pendant les 7 premiers jours, ni avec l'achat unique Kif-Kif+.
 Au-delà des 7 jours en version gratuite : au plus 2 publicités par jour via
-Google AdMob, avec le formulaire de consentement là où il est requis (voir la
-section dédiée ci-dessus).
+Google AdMob, non personnalisées et adaptées à tous les âges, avec le
+formulaire de consentement là où il est requis (voir la section dédiée
+ci-dessus).
 
 ## Les autorisations, et pourquoi
 
@@ -154,8 +163,9 @@ section dédiée ci-dessus).
   affichage des publicités) ; aussi, pour le partage en direct, par le serveur
   local temporaire. Vos rituels et prénoms ne sont jamais envoyés à l'éditeur ni
   à Google.
-- **Identifiant publicitaire (`AD_ID`)** — déclaré par Google AdMob pour la
-  publicité après 7 jours en version gratuite, selon votre consentement.
+- **Identifiant publicitaire** — **non demandé** : l'application retire
+  l'autorisation `AD_ID` que déclare Google AdMob, ainsi que celles des API
+  Privacy Sandbox.
 - **Notifications** — afficher le chrono en cours. Facultatif : l'application
   fonctionne sans.
 - **Réveil et démarrage de l'appareil** — autorisations du planificateur
@@ -187,8 +197,12 @@ publiée.
 
 ## Enfants
 
-Kif-Kif est réservée aux personnes de 18 ans et plus (usages de couple) et ne
-s'adresse pas aux enfants.
+Kif-Kif s'adresse aux personnes de 13 ans et plus. Elle n'est pas conçue pour
+les enfants de moins de 13 ans et ne fait pas partie du programme « Pour la
+famille » de Google Play. Comme certains utilisateurs peuvent être considérés
+comme des enfants selon la loi de leur pays, l'application ne crée aucun
+compte, ne demande l'âge de personne, et traite toutes les demandes de
+publicité comme si elles venaient d'un enfant (voir « Publicité différée »).
 
 ## Vos droits
 
@@ -207,8 +221,7 @@ sont sur votre téléphone, et vous gardez la main.
   sa copie se gère dans les paramètres de votre téléphone et de votre compte
   Google.
 - **Données publicitaires** : l'éditeur n'en détient aucune ; pour celles que
-  Google traite, utilisez les contrôles de Google (paramètres d'Android :
-  réinitialiser ou supprimer l'identifiant publicitaire ; Réglages → Choix
+  Google traite, utilisez les contrôles de Google (Réglages → Choix
   publicitaires dans l'application).
 
 Pour toute question : YoukarC@hotmail.com
