@@ -111,7 +111,7 @@ Ces données servent à la publicité, à l'analyse et à la prévention de la f
 et sont chiffrées pendant leur transmission (TLS). L'éditeur de Kif-Kif ne reçoit
 aucune de ces données. Vous pouvez réinitialiser ou supprimer l'identifiant
 publicitaire dans les paramètres d'Android ; la politique de Google s'applique :
-https://policies.google.com/privacy. L'achat unique Kif-Kif+ (3,99 €, sans
+https://policies.google.com/privacy. L'achat unique Kif-Kif+ (sans
 abonnement) supprime la publicité à vie : l'application ne lance alors jamais le SDK
 publicitaire et ne demande jamais d'annonce.
 
