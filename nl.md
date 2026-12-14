@@ -4,7 +4,7 @@ title: Privacybeleid - Kif-Kif
 
 # Privacybeleid van Kif-Kif
 
-**Laatst bijgewerkt: 18 oktober 2026**
+**Laatst bijgewerkt: 14 december 2026**
 **Geldt voor de Android-app Kif-Kif (Google Play, id `com.youkar.equilibre`).**
 **Uitgever: Youkar.** Contact: YoukarC@hotmail.com
 
@@ -15,8 +15,10 @@ Talen: [Français](./) · Nederlands · [English](en.html)
 
 ## In één zin
 
-Kif-Kif werkt zonder account en zonder server: wat je erin bijhoudt, blijft op
-je telefoon, en de uitgever ontvangt er niets van.
+Kif-Kif werkt zonder account en zonder server van de uitgever: wat je erin
+bijhoudt, blijft op je telefoon, en de uitgever ontvangt er niets van. Na de
+eerste 7 dagen toont de gratis versie reclame via Google AdMob, dat bepaalde
+technische gegevens kan verzamelen (zie hieronder).
 
 ## Wat op je toestel blijft
 
@@ -36,9 +38,11 @@ je Kif-Kif verwijdert, worden deze gegevens gewist.
 
 ## Wat je toestel verlaat
 
-Kif-Kif maakt zelf geen netwerkverbindingen: de app stuurt zelf geen gegevens
-naar de uitgever of naar derden. Een paar diensten van je telefoon of van Google
-kunnen wel een rol spelen, op jouw initiatief of volgens je instellingen.
+De uitgever beheert geen server en ontvangt geen enkel gegeven van jou: de app
+stuurt niets naar de uitgever. Wel communiceren twee Google-componenten in de
+app met de servers van Google: Google Play Billing (aankoop) en, na 7 dagen
+zonder Kif-Kif+, de Google Mobile Ads / AdMob-SDK (reclame). Live delen blijft
+op je lokale netwerk. Elk geval wordt hieronder toegelicht.
 
 ### Aankoop Kif-Kif+ (Google Play)
 
@@ -60,15 +64,64 @@ terugzetten. Kif-Kif vraagt dat dit **alleen gebeurt als die back-up
 versleuteld is**. Het is een dienst van Google, die je instelt (of uitschakelt)
 in de instellingen van je telefoon.
 
-### Bestanden die je zelf aanmaakt
+### Bestanden die je zelf aanmaakt (back-up, CSV-export en lokaal delen)
 
-Via Instellingen → Jullie gegevens kun je een back-up maken: een ZIP-bestand,
-versleuteld als je een wachtwoordzin kiest, **anders niet versleuteld**. Met
-Kif-Kif+ kun je ook de geschiedenis als CSV exporteren (leesbaar zoals het is).
-Deze bestanden gaan naar het deelmenu van het systeem: **jij** kiest de
-bestemming (map, berichtendienst, cloud...). Zodra het bestand elders naartoe
-is gestuurd, valt het onder het beleid van de gekozen dienst. Een back-up
-terugzetten betekent een door jou gekozen bestand samenvoegen.
+Via Instellingen → Jullie gegevens kun je een volledige back-up maken
+(ZIP-bestand, versleuteld als je een wachtwoordzin kiest, **anders niet
+versleuteld**), of vanuit een ritueel "Dit ritueel delen" gebruiken om alleen
+dat ritueel lokaal te delen (Quick Share, AirDrop, berichtendienst…). Met
+Kif-Kif+ kun je ook de geschiedenis als CSV exporteren. Deze bestanden gaan
+naar het deelmenu van het systeem: **jij** kiest de bestemming. Een back-up of
+gedeeld ritueel terugzetten betekent het gekozen bestand samenvoegen.
+
+### Uitgestelde reclame (Google AdMob)
+
+Volledige toegang tot Kif-Kif is gratis en **de eerste 7 dagen volledig
+reclamevrij** (de app start de reclame-SDK in die periode niet en vraagt geen
+advertenties op, en nooit als je Kif-Kif+ hebt; bij het opstarten laadt Android
+alleen een onderdeel van de bibliotheek van Google, dat geen advertenties opvraagt).
+
+Na 7 dagen zonder Kif-Kif+ kan **Google AdMob** (Google Mobile Ads-SDK)
+hoogstens **2 interstitial-advertenties per lokale kalenderdag** tonen, met
+minstens 5 minuten ertussen, nooit tijdens een timer of een potje. Vóór de
+allereerste advertentie verschijnt een infoscherm. Waar de wet het vereist
+(Europese Economische Ruimte, Verenigd Koninkrijk, Zwitserland) wordt een
+toestemmingsformulier getoond (Google User Messaging Platform); je kunt je keuze
+altijd herbekijken via Instellingen → Advertentiekeuzes.
+
+Zolang de SDK van Google actief is, verzamelt en deelt hij automatisch met
+Google, volgens de officiële pagina van Google
+(https://developers.google.com/admob/android/privacy/play-data-disclosure):
+
+- je **IP-adres** (waaruit een globale locatie kan worden afgeleid);
+- **interacties met advertenties en de app** (app starten, tikken, bekeken
+  video's);
+- **diagnostische gegevens** (crashrapporten, opstarttijd, vastlopers,
+  energieverbruik);
+- **toestel- en account-ID's** (Android-advertentie-ID, app set-ID).
+
+Deze gegevens dienen voor reclame, analyse en fraudepreventie en worden tijdens
+de overdracht versleuteld (TLS). De uitgever van Kif-Kif ontvangt er niets van.
+Je kunt de advertentie-ID resetten of verwijderen in de Android-instellingen;
+het privacybeleid van Google is van toepassing:
+https://policies.google.com/privacy. De eenmalige aankoop Kif-Kif+ (3,99 €,
+zonder abonnement) haalt de reclame voorgoed weg: de app start de reclame-SDK dan
+nooit en vraagt nooit een advertentie op.
+
+### Live delen (lokaal netwerk)
+
+Deze functie start alleen als je in een potje of ritueel op "Live delen" tikt.
+De telefoon opent dan een **tijdelijke** server, die **alleen op het lokale
+netwerk** bereikbaar is (dezelfde wifi, of de hotspot van deze telefoon). De
+toegang is beveiligd met een willekeurig token van 128 bit in de QR-code.
+Wie de QR-code scant, ziet op het eigen toestel de voornamen, scores en tellers
+van het ritueel of het potje, en kan ze alleen aanpassen als jij dat toestaat.
+
+Let op: op het lokale netwerk is de verbinding **niet versleuteld** (HTTP). Wie
+op dat netwerk de link in handen krijgt, zou deze informatie dus kunnen zien;
+deel de QR-code alleen met aanwezige personen. Er wordt niets naar de uitgever
+of via internet verstuurd. De server stopt zodra je het scherm verlaat (en na 5
+minuten op de achtergrond).
 
 ## Widget en melding
 
@@ -80,14 +133,19 @@ terugzetten betekent een door jou gekozen bestand samenvoegen.
 
 ## Reclame
 
-Geen reclame, geen advertentie-ID.
+Geen reclame tijdens de eerste 7 dagen, en nooit met de eenmalige aankoop
+Kif-Kif+. Na 7 dagen in de gratis versie: hoogstens 2 advertenties per dag via
+Google AdMob, met het toestemmingsformulier waar vereist (zie hierboven).
 
 ## De machtigingen, en waarom
 
 - **Google Play-facturering** — Kif-Kif+ kopen.
-- **Internet** — aangegeven door de factureringsbibliotheek van Google, voor de
-  aankoop en haar uitwisselingen met Google. De app gebruikt ze niet voor iets
-  anders.
+- **Internet en netwerkstatus** — gebruikt door Google Play Billing (aankoop
+  Kif-Kif+) en, na 7 dagen zonder Kif-Kif+, door Google AdMob (toestemming en
+  advertenties) en, voor live delen, door de tijdelijke lokale server. Je
+  rituelen en namen worden nooit naar de uitgever of naar Google verstuurd.
+- **Advertentie-ID (`AD_ID`)** — aangegeven door Google AdMob voor reclame na 7
+  dagen in de gratis versie, volgens jouw toestemming.
 - **Meldingen** — de lopende timer tonen. Optioneel: de app werkt ook zonder.
 - **Wekken en opstarten van het toestel** — machtigingen van de Android-planner
   die de widget gebruikt om up-to-date te blijven.
@@ -99,9 +157,10 @@ de gedeelde opslag van je telefoon.
 
 Je hoeft **geen account** aan te maken: geen e-mailadres, geen wachtwoord.
 
-Er is **geen bezoekersmeting**, geen analysetool, geen crashrapport dat op
-afstand wordt verstuurd, geen telemetrie van de uitgever, en geen component van
-derden dat je gebruik observeert.
+Er is **geen bezoekersmeting van de uitgever**, geen analyse- of
+crashrapporttool van de uitgever en geen telemetrie van de uitgever. De enige
+componenten van derden die communiceren zijn die van Google, hierboven
+beschreven (Play Billing en, na 7 dagen zonder Kif-Kif+, AdMob).
 
 Niets van wat je bijhoudt wordt door de uitgever verkocht, verhuurd of
 doorgegeven: hij krijgt er geen kopie van.
@@ -132,6 +191,9 @@ jij houdt de controle.
   in de database van de app, op de telefoon, zodat het hersteld kan worden);
   verwijder de app om alles van het toestel te wissen. Als je de Android-back-up hebt ingeschakeld, beheer je die
   kopie in de instellingen van je telefoon en je Google-account.
+- **Advertentiegegevens**: de uitgever heeft er geen; voor wat Google verwerkt,
+  gebruik je de controles van Google (Android-instellingen: advertentie-ID
+  resetten of verwijderen; Instellingen → Advertentiekeuzes in de app).
 
 Vragen? YoukarC@hotmail.com
 
