@@ -4,7 +4,7 @@ title: Privacy Policy - Kif-Kif
 
 # Kif-Kif Privacy Policy
 
-**Last updated: 18 October 2026**
+**Last updated: 14 December 2026**
 **Applies to the Kif-Kif Android app (Google Play, id `com.youkar.equilibre`).**
 **Publisher: Youkar.** Contact: YoukarC@hotmail.com
 
@@ -14,8 +14,10 @@ Languages: [Français](./) · [Nederlands](nl.html) · English
 
 ## In one sentence
 
-Kif-Kif works without an account and without a server: what you note in it
-stays on your phone, and the publisher receives none of it.
+Kif-Kif works without an account and without a publisher server: what you note
+in it stays on your phone, and the publisher receives none of it. After the
+first 7 days, the free version shows ads through Google AdMob, which may collect
+some technical data (see below).
 
 ## What stays on your device
 
@@ -34,10 +36,11 @@ Uninstalling Kif-Kif erases this data.
 
 ## What leaves your device
 
-Kif-Kif itself makes no network calls: the app does not send any data to the
-publisher or to third parties on its own. A few services of your phone or of
-Google may still come into play, at your initiative or according to your
-settings.
+The publisher runs no server and receives none of your data: the app sends
+nothing to the publisher. However, two Google components built into the app
+communicate with Google's servers: Google Play Billing (purchase) and, after 7
+days without Kif-Kif+, the Google Mobile Ads / AdMob SDK (advertising). Live
+sharing, for its part, stays on your local network. Each case is detailed below.
 
 ### Kif-Kif+ purchase (Google Play)
 
@@ -58,14 +61,60 @@ to your Google account and restore it on a new phone. Kif-Kif requires that
 this happen **only if that backup is encrypted**. It is a Google service, which
 you set (or turn off) in your phone's settings.
 
-### Files you create yourself
+### Files you create yourself (backup, CSV export and local sharing)
 
-In Settings → Your data, you can create a backup: a ZIP file, encrypted if you
-choose a passphrase, **unencrypted otherwise**. With Kif-Kif+, you can also
-export the history as CSV (readable as is). These files are handed to the
-system share sheet: **you** choose the destination (folder, messaging app,
-cloud...). Once the file is sent elsewhere, it falls under the policy of the
-service you chose. Restoring a backup means merging a file you have chosen.
+In Settings → Your data, you can create a full backup (ZIP file, encrypted if
+you choose a passphrase, **unencrypted otherwise**), or from any ritual use
+"Share this ritual" to share only that ritual locally with someone else (Quick
+Share, AirDrop, messaging…). With Kif-Kif+, you can also export history as CSV.
+These files are handed to the system share sheet: **you** choose the
+destination. Restoring a backup or shared ritual merges a file you chose.
+
+### Deferred advertising (Google AdMob)
+
+Full access to Kif-Kif is free and **completely ad-free for the first 7 days**
+(the app does not start the ad SDK and requests no ads during this grace
+period, nor ever if you own Kif-Kif+; at start-up Android only loads a component
+of Google's library, which requests no ads).
+
+After 7 days without Kif-Kif+, **Google AdMob** (Google Mobile Ads SDK) may
+display at most **2 interstitial ads per local calendar day**, at least 5
+minutes apart, never during a timer or a game. An information sheet is shown
+before the very first ad. Where required by law (European Economic Area, United
+Kingdom, Switzerland), a consent form (Google User Messaging Platform) is
+shown; you can review your choice anytime in Settings → Ad choices.
+
+While active, Google's SDK automatically collects and shares with Google, as per
+Google's official page
+(https://developers.google.com/admob/android/privacy/play-data-disclosure):
+
+- your **IP address** (which may be used to estimate general location);
+- **ad and app interactions** (app launch, taps, video views);
+- **diagnostic information** (crash logs, app launch time, hang rate, energy
+  usage);
+- **device and account identifiers** (Android advertising ID, app set ID).
+
+This data is used for advertising, analytics and fraud prevention, and is
+encrypted in transit (TLS). Kif-Kif's publisher receives none of it. You can
+reset or delete the advertising ID in Android settings; Google's privacy policy
+applies: https://policies.google.com/privacy. The one-time Kif-Kif+ purchase
+(EUR 3.99, no subscription) removes ads for life: the app then never starts the ad SDK
+and never requests an ad.
+
+### Live sharing (local network)
+
+This feature only starts if you tap "Share live" in a game or ritual. The phone
+then opens a **temporary** server, reachable **only on the local network** (the
+same Wi-Fi, or this phone's hotspot). Access is protected by a random 128-bit
+token contained in the QR code. People who scan the QR code see the first names,
+scores and counts of the ritual or game on their own device, and can edit them
+only if you allow it.
+
+Please note: on the local network the connection is **not encrypted** (HTTP).
+Anyone on that network who obtained the link could therefore see this
+information; share the QR code only with people who are present. Nothing is
+sent to the publisher or over the internet. The server stops when you leave the
+screen (and after 5 minutes in the background).
 
 ## Widget and notification
 
@@ -77,13 +126,19 @@ service you chose. Restoring a backup means merging a file you have chosen.
 
 ## Advertising
 
-No ads, no advertising ID.
+No ads during the first 7 days, and never with the one-time Kif-Kif+ purchase.
+After 7 days on the free version: at most 2 ads per day via Google AdMob,
+with the consent form where required (see above).
 
 ## Permissions, and why
 
 - **Google Play billing** — buying Kif-Kif+.
-- **Internet** — declared by Google's billing library, for the purchase and
-  its exchanges with Google. The app makes no other use of it.
+- **Internet and network state** — used by Google Play Billing (Kif-Kif+
+  purchase) and, after 7 days without Kif-Kif+, by Google AdMob (consent and ad
+  delivery) and, for live sharing, by the temporary local server. Your rituals
+  and names are never sent to the publisher or to Google.
+- **Advertising ID (`AD_ID`)** — declared by Google AdMob for ads after 7 days
+  on the free version, subject to your consent.
 - **Notifications** — showing the running timer. Optional: the app works
   without it.
 - **Wake and device startup** — permissions of the Android scheduler that the
@@ -96,9 +151,10 @@ or your phone's shared storage.
 
 There is **no account** to create: no email address, no password.
 
-There is **no audience measurement**, no analytics tool, no crash report sent
-remotely, no publisher telemetry, and no third-party component observing how
-you use it.
+There is **no publisher audience measurement**, no publisher analytics or crash
+reporting tool, and no publisher telemetry. The only third-party components that
+communicate are the Google ones described above (Play Billing and, after 7 days
+without Kif-Kif+, AdMob).
 
 Nothing you note is sold, rented or passed on by the publisher: it receives no
 copy of it.
@@ -130,6 +186,9 @@ stay in control.
   the app's database, on the phone, so it can be restored); uninstall the app
   to erase everything from the device. If you turned on Android backup, you manage that copy in
   your phone's and Google account's settings.
+- **Advertising data**: the publisher holds none; for what Google processes, use
+  Google's controls (Android settings: reset or delete the advertising ID;
+  Settings → Ad choices in the app).
 
 Questions? YoukarC@hotmail.com
 
