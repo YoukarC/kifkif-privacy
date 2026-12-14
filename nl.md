@@ -98,12 +98,21 @@ Google, volgens de officiële pagina van Google
   video's);
 - **diagnostische gegevens** (crashrapporten, opstarttijd, vastlopers,
   energieverbruik);
-- **toestel- en account-ID's** (Android-advertentie-ID, app set-ID).
+- **toestel-ID's** (app set-ID; nooit de Android-advertentie-ID, zie
+  hieronder).
+
+**Reclame geschikt voor alle leeftijden.** Kif-Kif is bedoeld voor personen
+van 13 jaar en ouder en vraagt niemand naar zijn leeftijd. Elke
+advertentieaanvraag krijgt daarom de behandeling voor kinderen: geen reclame
+op basis van interesses, geen remarketing, geen overdracht van de
+Android-advertentie-ID, en alleen advertenties waarvan de inhoud voor iedereen
+geschikt is (classificatie G). De app verwijdert ook de machtigingen die de
+bibliotheek van Google aangeeft voor de advertentie-ID en de Privacy
+Sandbox-API's (interesses, attributie).
 
 Deze gegevens dienen voor reclame, analyse en fraudepreventie en worden tijdens
 de overdracht versleuteld (TLS). De uitgever van Kif-Kif ontvangt er niets van.
-Je kunt de advertentie-ID resetten of verwijderen in de Android-instellingen;
-het privacybeleid van Google is van toepassing:
+Het privacybeleid van Google is van toepassing:
 https://policies.google.com/privacy. De eenmalige aankoop Kif-Kif+ (zonder
 abonnement) haalt de reclame voorgoed weg: de app start de reclame-SDK dan
 nooit en vraagt nooit een advertentie op.
@@ -135,7 +144,8 @@ minuten op de achtergrond).
 
 Geen reclame tijdens de eerste 7 dagen, en nooit met de eenmalige aankoop
 Kif-Kif+. Na 7 dagen in de gratis versie: hoogstens 2 advertenties per dag via
-Google AdMob, met het toestemmingsformulier waar vereist (zie hierboven).
+Google AdMob, niet gepersonaliseerd en geschikt voor alle leeftijden, met het
+toestemmingsformulier waar vereist (zie hierboven).
 
 ## De machtigingen, en waarom
 
@@ -144,8 +154,8 @@ Google AdMob, met het toestemmingsformulier waar vereist (zie hierboven).
   Kif-Kif+) en, na 7 dagen zonder Kif-Kif+, door Google AdMob (toestemming en
   advertenties) en, voor live delen, door de tijdelijke lokale server. Je
   rituelen en namen worden nooit naar de uitgever of naar Google verstuurd.
-- **Advertentie-ID (`AD_ID`)** — aangegeven door Google AdMob voor reclame na 7
-  dagen in de gratis versie, volgens jouw toestemming.
+- **Advertentie-ID** — **niet gevraagd**: de app verwijdert de machtiging
+  `AD_ID` die Google AdMob aangeeft, en die van de Privacy Sandbox-API's.
 - **Meldingen** — de lopende timer tonen. Optioneel: de app werkt ook zonder.
 - **Wekken en opstarten van het toestel** — machtigingen van de Android-planner
   die de widget gebruikt om up-to-date te blijven.
@@ -175,8 +185,12 @@ door, als hij dat wil. Deze knop bestaat niet in de gepubliceerde versie.
 
 ## Kinderen
 
-Kif-Kif is bedoeld voor personen van 18 jaar en ouder (gebruik als koppel) en
-richt zich niet op kinderen.
+Kif-Kif is bedoeld voor personen van 13 jaar en ouder. De app is niet
+ontworpen voor kinderen jonger dan 13 en maakt geen deel uit van het
+Gezinsprogramma van Google Play. Omdat sommige gebruikers volgens de wet van
+hun land als kind kunnen gelden, maakt de app geen account aan, vraagt ze
+niemand naar zijn leeftijd en behandelt ze elke advertentieaanvraag alsof ze
+van een kind komt (zie "Uitgestelde reclame").
 
 ## Je rechten
 
@@ -192,8 +206,8 @@ jij houdt de controle.
   verwijder de app om alles van het toestel te wissen. Als je de Android-back-up hebt ingeschakeld, beheer je die
   kopie in de instellingen van je telefoon en je Google-account.
 - **Advertentiegegevens**: de uitgever heeft er geen; voor wat Google verwerkt,
-  gebruik je de controles van Google (Android-instellingen: advertentie-ID
-  resetten of verwijderen; Instellingen → Advertentiekeuzes in de app).
+  gebruik je de controles van Google (Instellingen → Advertentiekeuzes in de
+  app).
 
 Vragen? YoukarC@hotmail.com
 
