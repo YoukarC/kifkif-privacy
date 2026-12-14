@@ -98,7 +98,7 @@ This data is used for advertising, analytics and fraud prevention, and is
 encrypted in transit (TLS). Kif-Kif's publisher receives none of it. You can
 reset or delete the advertising ID in Android settings; Google's privacy policy
 applies: https://policies.google.com/privacy. The one-time Kif-Kif+ purchase
-(EUR 3.99, no subscription) removes ads for life: the app then never starts the ad SDK
+(no subscription) removes ads for life: the app then never starts the ad SDK
 and never requests an ad.
 
 ### Live sharing (local network)
