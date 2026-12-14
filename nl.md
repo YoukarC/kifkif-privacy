@@ -104,8 +104,8 @@ Deze gegevens dienen voor reclame, analyse en fraudepreventie en worden tijdens
 de overdracht versleuteld (TLS). De uitgever van Kif-Kif ontvangt er niets van.
 Je kunt de advertentie-ID resetten of verwijderen in de Android-instellingen;
 het privacybeleid van Google is van toepassing:
-https://policies.google.com/privacy. De eenmalige aankoop Kif-Kif+ (3,99 €,
-zonder abonnement) haalt de reclame voorgoed weg: de app start de reclame-SDK dan
+https://policies.google.com/privacy. De eenmalige aankoop Kif-Kif+ (zonder
+abonnement) haalt de reclame voorgoed weg: de app start de reclame-SDK dan
 nooit en vraagt nooit een advertentie op.
 
 ### Live delen (lokaal netwerk)
