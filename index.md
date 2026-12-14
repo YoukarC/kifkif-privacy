@@ -4,7 +4,7 @@ title: Politique de confidentialité - Kif-Kif
 
 # Politique de confidentialité de Kif-Kif
 
-**Dernière mise à jour : 18 octobre 2026**
+**Dernière mise à jour : 14 décembre 2026**
 **S'applique à l'application Android Kif-Kif (Google Play, identifiant `com.youkar.equilibre`).**
 **Éditeur : Youkar.** Contact : YoukarC@hotmail.com
 
@@ -15,8 +15,10 @@ Langues : Français · [Nederlands](nl.html) · [English](en.html)
 
 ## En une phrase
 
-Kif-Kif fonctionne sans compte et sans serveur : ce que vous y notez reste sur
-votre téléphone, et l'éditeur n'en reçoit rien.
+Kif-Kif fonctionne sans compte et sans serveur de l'éditeur : ce que vous y
+notez reste sur votre téléphone, et l'éditeur n'en reçoit rien. Après les 7
+premiers jours, la version gratuite affiche de la publicité par Google AdMob,
+qui peut collecter certaines données techniques (voir plus bas).
 
 ## Ce qui reste sur votre appareil
 
@@ -36,10 +38,12 @@ applications n'ont pas accès. Désinstaller Kif-Kif efface ces données.
 
 ## Ce qui quitte votre appareil
 
-Kif-Kif ne contient aucun appel réseau de sa part : l'application n'envoie
-elle-même aucune donnée à l'éditeur ni à un tiers. Quelques services du
-téléphone ou de Google peuvent toutefois intervenir, à votre initiative ou selon
-vos réglages.
+L'éditeur ne gère aucun serveur et ne reçoit aucune de vos données : l'application
+n'envoie rien à l'éditeur. En revanche, deux composants de Google intégrés à
+l'application communiquent avec les serveurs de Google : Google Play Billing
+(achat) et, après 7 jours sans Kif-Kif+, le SDK Google Mobile Ads / AdMob
+(publicité). Le partage en direct, lui, reste sur votre réseau local. Chaque cas
+est détaillé ci-dessous.
 
 ### Achat Kif-Kif+ (Google Play)
 
@@ -63,15 +67,69 @@ téléphone. Kif-Kif demande que cela n'ait lieu **que si cette sauvegarde est
 chiffrée**. C'est un service de Google, que vous réglez (ou désactivez) dans les
 paramètres de votre téléphone.
 
-### Les fichiers que vous créez vous-même
+### Les fichiers que vous créez vous-même (sauvegarde, export CSV et partage local)
 
-Dans Réglages → Vos données, vous pouvez créer une sauvegarde : un fichier ZIP,
-chiffré si vous choisissez une phrase de passe, **non chiffré sinon**. Avec
-Kif-Kif+, vous pouvez aussi exporter l'historique en CSV (lisible tel quel). Ces
-fichiers sont remis à la feuille de partage du système : c'est **vous** qui
-choisissez la destination (dossier, messagerie, cloud…). Une fois le fichier
-envoyé ailleurs, il relève de la politique du service choisi. Restaurer une
-sauvegarde, c'est fusionner un fichier que vous avez choisi.
+Dans Réglages → Vos données, vous pouvez créer une sauvegarde complète (fichier
+ZIP, chiffré si vous choisissez une phrase de passe, **non chiffré sinon**), ou
+depuis un rituel utiliser « Partager ce rituel » pour partager uniquement ce
+rituel avec un proche (Quick Share, AirDrop, messagerie…). Avec Kif-Kif+, vous
+pouvez aussi exporter l'historique en CSV (lisible tel quel). Ces fichiers sont
+remis à la feuille de partage du système : c'est **vous** qui choisissez la
+destination. Une fois le fichier envoyé ailleurs, il relève de la politique du
+service choisi. Restaurer une sauvegarde ou un rituel partagé, c'est fusionner
+un fichier que vous avez choisi.
+
+### Publicité différée (Google AdMob)
+
+L'accès complet à Kif-Kif est gratuit et **sans aucune publicité pendant les 7
+premiers jours** (l'application ne lance pas le SDK publicitaire et ne demande
+aucune annonce pendant cette période, ni jamais si vous disposez de Kif-Kif+ ;
+Android charge seulement au démarrage un composant de la bibliothèque de Google,
+qui ne demande aucune annonce).
+
+Passé ce délai de 7 jours et sans Kif-Kif+, **Google AdMob** (SDK Google Mobile
+Ads) peut afficher au maximum **2 publicités interstitielles par jour calendaire
+local**, espacées d'au moins 5 minutes, jamais pendant un chrono ni une partie.
+Une feuille d'information s'affiche avant la toute première publicité. Là où la
+loi l'exige (Espace économique européen, Royaume-Uni, Suisse), un formulaire de
+consentement (Google User Messaging Platform) est présenté ; vous pouvez revoir
+votre choix à tout moment dans Réglages → Choix publicitaires.
+
+Lorsqu'il est actif, le SDK de Google collecte et partage automatiquement avec
+Google, selon la page officielle de Google
+(https://developers.google.com/admob/android/privacy/play-data-disclosure) :
+
+- votre **adresse IP** (qui permet d'estimer une localisation approximative) ;
+- des **interactions avec les publicités et l'application** (lancement de
+  l'application, appuis, vidéos vues) ;
+- des **informations de diagnostic** (rapports de plantage, temps de lancement,
+  blocages, consommation d'énergie) ;
+- des **identifiants d'appareil et de compte** (identifiant publicitaire
+  Android, identifiant d'ensemble d'applications).
+
+Ces données servent à la publicité, à l'analyse et à la prévention de la fraude,
+et sont chiffrées pendant leur transmission (TLS). L'éditeur de Kif-Kif ne reçoit
+aucune de ces données. Vous pouvez réinitialiser ou supprimer l'identifiant
+publicitaire dans les paramètres d'Android ; la politique de Google s'applique :
+https://policies.google.com/privacy. L'achat unique Kif-Kif+ (3,99 €, sans
+abonnement) supprime la publicité à vie : l'application ne lance alors jamais le SDK
+publicitaire et ne demande jamais d'annonce.
+
+### Partage en direct (réseau local)
+
+Cette fonction ne s'active que si vous touchez « Partager en direct » dans une
+partie ou un rituel. Le téléphone ouvre alors un serveur **temporaire**,
+joignable **uniquement sur le réseau local** (le même Wi-Fi, ou le partage de
+connexion de ce téléphone). L'accès est protégé par un jeton aléatoire de 128
+bits contenu dans le QR code. Les personnes qui scannent le QR code voient sur
+leur propre appareil les prénoms, les scores et les compteurs du rituel ou de la
+partie, et peuvent les modifier seulement si vous l'autorisez.
+
+À savoir : sur le réseau local, la connexion n'est **pas chiffrée** (HTTP). Toute
+personne de ce réseau qui obtiendrait le lien pourrait donc voir ces
+informations ; partagez le QR code seulement avec les personnes présentes.
+Rien n'est envoyé à l'éditeur ni sur Internet. Le serveur s'arrête quand vous
+quittez l'écran (et après 5 minutes en arrière-plan).
 
 ## Widget et notification
 
@@ -83,14 +141,21 @@ sauvegarde, c'est fusionner un fichier que vous avez choisi.
 
 ## Publicité
 
-Aucune publicité, aucun identifiant publicitaire.
+Aucune publicité pendant les 7 premiers jours, ni avec l'achat unique Kif-Kif+.
+Au-delà des 7 jours en version gratuite : au plus 2 publicités par jour via
+Google AdMob, avec le formulaire de consentement là où il est requis (voir la
+section dédiée ci-dessus).
 
 ## Les autorisations, et pourquoi
 
 - **Facturation Google Play** — acheter Kif-Kif+.
-- **Internet** — déclarée par la bibliothèque de facturation de Google, pour
-  l'achat et ses échanges avec Google. L'application n'en fait pas d'autre
-  usage.
+- **Internet et état du réseau** — utilisés par Google Play Billing (achat
+  Kif-Kif+) et, après 7 jours sans Kif-Kif+, par Google AdMob (consentement et
+  affichage des publicités) ; aussi, pour le partage en direct, par le serveur
+  local temporaire. Vos rituels et prénoms ne sont jamais envoyés à l'éditeur ni
+  à Google.
+- **Identifiant publicitaire (`AD_ID`)** — déclaré par Google AdMob pour la
+  publicité après 7 jours en version gratuite, selon votre consentement.
 - **Notifications** — afficher le chrono en cours. Facultatif : l'application
   fonctionne sans.
 - **Réveil et démarrage de l'appareil** — autorisations du planificateur
@@ -103,9 +168,10 @@ position, vos contacts ni au stockage partagé de votre téléphone.
 
 Il n'y a **aucun compte** à créer : ni adresse e-mail, ni mot de passe.
 
-Il n'y a **aucune mesure d'audience**, aucun outil d'analyse, aucun rapport de
-plantage envoyé à distance, aucune télémétrie de l'éditeur, et aucun composant
-tiers d'observation de votre usage.
+Il n'y a **aucune mesure d'audience de l'éditeur**, aucun outil d'analyse ou de
+rapport de plantage de l'éditeur, et aucune télémétrie de l'éditeur. Les seuls
+composants tiers qui communiquent sont ceux de Google décrits plus haut (Play
+Billing et, après 7 jours sans Kif-Kif+, AdMob).
 
 Rien de ce que vous notez n'est vendu, loué ou transmis par l'éditeur : il n'en
 reçoit aucune copie.
@@ -140,6 +206,10 @@ sont sur votre téléphone, et vous gardez la main.
   l'appareil. Si vous avez activé la sauvegarde Android,
   sa copie se gère dans les paramètres de votre téléphone et de votre compte
   Google.
+- **Données publicitaires** : l'éditeur n'en détient aucune ; pour celles que
+  Google traite, utilisez les contrôles de Google (paramètres d'Android :
+  réinitialiser ou supprimer l'identifiant publicitaire ; Réglages → Choix
+  publicitaires dans l'application).
 
 Pour toute question : YoukarC@hotmail.com
 
